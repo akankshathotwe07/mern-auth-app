@@ -66,7 +66,7 @@ This project integrates **JWT-based authentication**, **bcrypt password hashing*
 |----------|----------|----------|----------|
 | React.js | Node.js | MongoDB | Nodemailer |
 | Context API | Express.js | Mongoose | Brevo SMTP |
-| Axios | JWT Auth |  |  |
+| Axios | JWT Auth |TAilwind Css  | React-Toastify |
 
 ---
 
